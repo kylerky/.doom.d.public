@@ -64,3 +64,5 @@
 (package! auto-dark)
 (package! msgpack)
 (package! tramp-rpc :recipe (:host github :repo "ArthurHeymans/emacs-tramp-rpc" :files ("lisp/*.el")))
+(package! sage-shell-mode)
+(package! ob-sagemath)

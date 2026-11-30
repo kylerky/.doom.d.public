@@ -384,6 +384,12 @@
   :custom
   ((apheleia-remote-algorithm 'remote)))
 
+(use-package! ob-sagemath
+  :after org
+  :config
+  (setq org-babel-default-header-args:sage '((:session . t)
+                                             (:results . "output"))))
+
 (use-package! indent-bars
   :config
   (setq
