@@ -267,6 +267,13 @@
          (require 'org-roam-export)
          (org-roam-db-autosync-mode)))
 
+(use-package! neocaml)
+(use-package! ocaml-eglot
+  :after neocaml
+  :hook
+  ((neocaml-base-mode . ocaml-eglot-mode)
+   (ocaml-eglot-mode . eglot-ensure)))
+
 (use-package! org-transclusion
   :after org
   :custom
@@ -366,10 +373,8 @@
   :hook
   ((racket-mode . racket-smart-open-bracket-mode)))
 
-(use-package! flycheck-eglot
-  :after (flycheck eglot)
-  :custom
-  (flycheck-eglot-exclusive nil)
+(use-package! flycheck
+  :hook ((after-init . global-flycheck-annotate-mode))
   :config
   (global-flycheck-eglot-mode 1))
 

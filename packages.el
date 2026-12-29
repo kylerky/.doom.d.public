@@ -57,7 +57,6 @@
 (package! shimbun)
 (package! piem)
 
-(package! flycheck-eglot)
 (package! guix)
 (package! ob-mermaid)
 (package! windresize)
@@ -66,3 +65,6 @@
 (package! tramp-rpc :recipe (:host github :repo "ArthurHeymans/emacs-tramp-rpc" :files ("lisp/*.el")))
 (package! sage-shell-mode)
 (package! ob-sagemath)
+
+(package! neocaml)
+(package! ocaml-eglot)
